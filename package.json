@@ -1,0 +1,30 @@
+{
+  "name": "control-runner-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --hot src/index.ts",
+    "seed": "bun src/seed.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write src api tests eslint.config.js",
+    "format:check": "prettier --check src api tests eslint.config.js",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@better-auth/expo": "1.7.31",
+    "@hono/zod-validator": "0.9.1",
+    "better-auth": "1.7.31",
+    "hono": "4.13.27",
+    "mongodb": "7.10.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.5",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.76.0"
+  }
+}

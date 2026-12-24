@@ -1,0 +1,7 @@
+[install]
+exact = true
+auto = "disable"
+# Refuerzo: aplica --ignore-scripts aunque alguien olvide el flag (o lo invoque Expo CLI).
+ignoreScripts = true
+# Rechaza versiones publicadas hace menos de 3 días (segundos).
+minimumReleaseAge = 259200
